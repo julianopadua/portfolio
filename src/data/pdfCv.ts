@@ -62,7 +62,7 @@ export const pdfCvDocument: PdfCvDocument = {
     linkedin: profile.links.linkedin,
     github: profile.links.github,
     portfolio: 'https://julianopadua.github.io/portfolio/#/about',
-    photoSrc: 'public/imgs/new-img.png',
+    photoSrc: 'public/imgs/new-img-pdf.jpg',
   },
   skills: [
     {
