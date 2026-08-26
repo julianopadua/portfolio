@@ -10,8 +10,8 @@ export const cvDocument: CvDocumentData = {
       en: 'Machine Learning Researcher | Fraud Business Analyst | Data & Environmental Intelligence',
     },
     summary: {
-      pt: 'Engenheiro de Computação formado pela UFSCar, com experiência em ciência de dados, análise de mercado e desenvolvimento de soluções orientadas a resultados. Atuo na interseção entre engenharia de software, machine learning, estatística e BI, com exposição a inteligência de mercado e prevenção a fraudes.',
-      en: 'Computer Engineering graduate from UFSCar, with experience in data science, market analysis, and the development of results-oriented solutions. I work at the intersection of software engineering, machine learning, statistics, and BI, with exposure to market intelligence and fraud prevention.',
+      pt: 'Doutorando em Ciência da Computação no PPGCC/UFSCar e engenheiro de computação formado pela UFSCar, com experiência em ciência de dados, análise de mercado e desenvolvimento de soluções orientadas a resultados. Pesquiso fusão temporal e generalização espacial para suscetibilidade dinâmica a focos ativos em Unidades de Conservação brasileiras.',
+      en: 'Ph.D. student in Computer Science at PPGCC/UFSCar and Computer Engineering graduate from UFSCar, with experience in data science, market analysis, and results-oriented solution development. I research temporal fusion and spatial generalization for dynamic active-fire susceptibility in Brazilian Conservation Units.',
     },
     photoSrc: publicAsset('imgs/new-img.png'),
     email: profile.email,
@@ -156,6 +156,19 @@ export const cvDocument: CvDocumentData = {
 
   education: [
     {
+      id: 'ufscar-phd',
+      degree: {
+        pt: 'Doutorado em Ciência da Computação',
+        en: 'Ph.D. in Computer Science',
+      },
+      institution: {
+        pt: 'Universidade Federal de São Carlos (UFSCar) - PPGCC',
+        en: 'Federal University of São Carlos (UFSCar) - PPGCC',
+      },
+      period: { pt: 'Ago 2026 - Ago 2030', en: 'Aug 2026 - Aug 2030' },
+      location: { pt: 'São Carlos, SP', en: 'São Carlos, SP' },
+    },
+    {
       id: 'ufscar-bsc',
       degree: {
         pt: 'Bacharelado em Engenharia da Computação',
@@ -270,6 +283,18 @@ export const cvDocument: CvDocumentData = {
       description: {
         pt: 'Previsão de focos de incêndio no Cerrado com variáveis climáticas (INMET e BDQueimadas); comparativo de modelos, feature engineering e tratamento de desbalanceamento. Defesa em mar/2026.',
         en: 'Cerrado fire hotspot prediction using climate variables (INMET and INPE records); model comparison, feature engineering, and class imbalance treatment. Defended Mar 2026.',
+      },
+    },
+    {
+      id: 'phd-active-fire',
+      title: {
+        pt: 'Pesquisa de doutorado em suscetibilidade dinâmica a focos ativos',
+        en: 'Ph.D. research on dynamic active-fire susceptibility',
+      },
+      organization: { pt: 'PPGCC/UFSCar', en: 'PPGCC/UFSCar' },
+      description: {
+        pt: 'Doutorado em Ciência da Computação com foco em fusão temporal e generalização espacial usando sensoriamento remoto, machine learning, calibração probabilística e workflows reprodutíveis.',
+        en: 'Computer Science Ph.D. focused on temporal fusion and spatial generalization using remote sensing, machine learning, probabilistic calibration, and reproducible workflows.',
       },
     },
     {

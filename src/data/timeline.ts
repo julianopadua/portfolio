@@ -6,7 +6,7 @@ export const timelineEvents: TimelineEvent[] = [
     kind: 'education',
     start: '2021-08',
     sortOrder: 1,
-    logo: 'icons/ufscar-logo.png',
+    logo: 'imgs/image.png',
     displayPeriod: { pt: 'Ago 2021', en: 'Aug 2021' },
     title: {
       pt: 'Iniciei meu bacharelado em Engenharia da Computação',
@@ -27,7 +27,7 @@ export const timelineEvents: TimelineEvent[] = [
     kind: 'education',
     start: '2022-02',
     sortOrder: 2,
-    logo: 'icons/ufscar-logo.png',
+    logo: 'imgs/image.png',
     displayPeriod: { pt: 'Fev 2022', en: 'Feb 2022' },
     title: {
       pt: 'Entrei no programa de monitoria como monitor de Introdução à Computação',
@@ -44,7 +44,7 @@ export const timelineEvents: TimelineEvent[] = [
     kind: 'education',
     start: '2023-05',
     sortOrder: 3,
-    logo: 'icons/ufscar-logo.png',
+    logo: 'imgs/image.png',
     displayPeriod: { pt: 'Mai 2023', en: 'May 2023' },
     title: {
       pt: 'Comecei como tutor de Geometria Analítica',
@@ -247,7 +247,7 @@ export const timelineEvents: TimelineEvent[] = [
     kind: 'research',
     start: '2026-03',
     sortOrder: 14,
-    logo: 'icons/ufscar-logo.png',
+    logo: 'imgs/image.png',
     displayPeriod: { pt: 'Mar 2026', en: 'Mar 2026' },
     title: {
       pt: 'Defendi meu TCC sobre previsão de focos de incêndio no Cerrado',
@@ -304,7 +304,7 @@ export const timelineEvents: TimelineEvent[] = [
     kind: 'education',
     start: '2026-07',
     sortOrder: 17,
-    logo: 'icons/ufscar-logo.png',
+    logo: 'imgs/image.png',
     displayPeriod: { pt: 'Jul 2026', en: 'Jul 2026' },
     title: {
       pt: 'Concluí meu bacharelado em Engenharia da Computação',
@@ -320,5 +320,27 @@ export const timelineEvents: TimelineEvent[] = [
     },
     href: 'https://www.ufscar.br/',
     tags: ['education', 'graduation'],
+  },
+  {
+    id: 'ufscar-phd',
+    kind: 'education',
+    start: '2026-08',
+    sortOrder: 18,
+    logo: 'imgs/image.png',
+    displayPeriod: { pt: 'Ago 2026', en: 'Aug 2026' },
+    title: {
+      pt: 'Iniciei meu doutorado em Ciência da Computação',
+      en: 'I started my Ph.D. in Computer Science',
+    },
+    organization: {
+      pt: 'PPGCC, Universidade Federal de São Carlos (UFSCar)',
+      en: 'PPGCC, Federal University of São Carlos (UFSCar)',
+    },
+    summary: {
+      pt: 'Pesquisa em fusão temporal e generalização espacial para suscetibilidade dinâmica a focos ativos em Unidades de Conservação brasileiras.',
+      en: 'Research on temporal fusion and spatial generalization for dynamic active-fire susceptibility in Brazilian Conservation Units.',
+    },
+    href: 'https://www.ppgcc.ufscar.br/',
+    tags: ['phd', 'machine-learning', 'remote-sensing', 'wildfire'],
   },
 ]

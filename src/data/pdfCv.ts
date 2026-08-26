@@ -49,12 +49,12 @@ export const pdfCvDocument: PdfCvDocument = {
   profile: {
     name: profile.name,
     title: {
-      pt: 'Engenheiro de AI & Automação de Dados | Python, ML, Análise de Fraude, Pipelines de Dados',
-      en: 'AI & Data Automation Engineer | Python, ML, Fraud Analytics, Data Pipelines',
+      pt: 'Doutorando em Ciência da Computação | Python, ML, Análise de Fraude, Pipelines de Dados',
+      en: 'Ph.D. Student in Computer Science | Python, ML, Fraud Analytics, Data Pipelines',
     },
     summary: {
-      pt: 'Engenheiro de Computação formado pela UFSCar, com experiência em análise de fraude, inteligência de mercado, automação em Python, pipelines de dados e machine learning aplicado a bases reais. Atuação atual em ambiente 100% em inglês na InComm Payments, usando Splunk, Accertify, KPIs e automações em Python para apoiar monitoramento de fraude e análise operacional.',
-      en: 'Computer Engineering graduate from UFSCar, with experience in fraud analytics, market intelligence, Python automation, data pipelines, and machine learning applied to real-world datasets. Currently working in a 100% English-speaking environment at InComm Payments, using Splunk, Accertify, KPIs, and Python automations to support fraud monitoring and operational analysis.',
+      pt: 'Doutorando em Ciência da Computação no PPGCC/UFSCar e engenheiro de computação formado pela UFSCar, com experiência em análise de fraude, inteligência de mercado, automação em Python, pipelines de dados e machine learning aplicado a bases reais. Pesquisa atual em suscetibilidade dinâmica a focos ativos em Unidades de Conservação brasileiras.',
+      en: 'Ph.D. student in Computer Science at PPGCC/UFSCar and Computer Engineering graduate from UFSCar, with experience in fraud analytics, market intelligence, Python automation, data pipelines, and machine learning applied to real-world datasets. Current research focuses on dynamic active-fire susceptibility in Brazilian Conservation Units.',
     },
     email: profile.email,
     phone: '+55 (34) 99911-9610',
@@ -283,20 +283,31 @@ export const pdfCvDocument: PdfCvDocument = {
   ],
   education: [
     {
-      id: 'ufscar',
-      organization: 'Universidade Federal de São Carlos (UFSCar)',
+      id: 'ufscar-phd',
+      organization: 'UFSCar - PPGCC',
+      title: {
+        pt: 'Doutorado em Ciência da Computação',
+        en: 'Ph.D. in Computer Science',
+      },
+      location: { pt: 'São Carlos, SP', en: 'São Carlos, SP' },
+      period: { pt: 'Ago 2026 - Ago 2030', en: 'Aug 2026 - Aug 2030' },
+      bullets: [
+        {
+          pt: 'PPGCC - fusão temporal, generalização espacial, sensoriamento remoto e machine learning.',
+          en: 'PPGCC - temporal fusion, spatial generalization, remote sensing, and machine learning.',
+        },
+      ],
+    },
+    {
+      id: 'ufscar-bsc',
+      organization: 'UFSCar',
       title: {
         pt: 'Bacharelado em Engenharia da Computação',
         en: "BSc in Computer Engineering",
       },
       location: { pt: 'São Carlos, SP', en: 'São Carlos, SP' },
       period: { pt: 'Ago 2021 - Jul 2026', en: 'Aug 2021 - Jul 2026' },
-      bullets: [
-        {
-          pt: 'Graduação concluída em julho de 2026.',
-          en: 'Graduated in July 2026.',
-        },
-      ],
+      bullets: [],
     },
   ],
   languages: {

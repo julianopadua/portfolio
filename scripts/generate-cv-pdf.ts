@@ -160,8 +160,10 @@ function renderLanguages(locale: PdfCvLocale): string {
 
 function renderEducation(locale: PdfCvLocale): string {
   return pdfCvDocument.education
-    .map(
-      (entry) => `
+    .map((entry) => {
+      const note = entry.bullets[0]?.[locale]
+
+      return `
         <article class="cv-edu-item">
           <p class="cv-edu-item__degree">${escapeHtml(entry.title[locale])}</p>
           <p class="cv-edu-item__institution">${escapeHtml(entry.organization)}</p>
@@ -169,10 +171,10 @@ function renderEducation(locale: PdfCvLocale): string {
             <span class="cv-edu-item__meta-item">${calendarIcon()}${escapeHtml(entry.period?.[locale] ?? '')}</span>
             <span class="cv-edu-item__meta-item">${icon('map')}${escapeHtml(entry.location?.[locale] ?? '')}</span>
           </div>
-          <p class="cv-achievement__desc">${escapeHtml(entry.bullets[0]?.[locale] ?? '')}</p>
+          ${note ? `<p class="cv-achievement__desc">${escapeHtml(note)}</p>` : ''}
         </article>
-      `,
-    )
+      `
+    })
     .join('')
 }
 
@@ -324,6 +326,25 @@ function renderHtml(locale: PdfCvLocale): string {
           .cv-pdf-other-experience .cv-compact__meta {
             margin-top: 0.3mm;
           }
+          .cv-pdf-education .cv-edu-item {
+            margin-bottom: 2mm;
+          }
+          .cv-pdf-education .cv-edu-item__degree {
+            font-size: 8.5pt;
+          }
+          .cv-pdf-education .cv-edu-item__institution {
+            font-size: 8.8pt;
+            margin: 0.2mm 0;
+          }
+          .cv-pdf-education .cv-edu-item__meta {
+            font-size: 8pt;
+            gap: 1mm 2.5mm;
+          }
+          .cv-pdf-education .cv-achievement__desc {
+            font-size: 8pt;
+            line-height: 1.16;
+            margin-top: 0.8mm;
+          }
           @media print {
             .cv-document--print .cv-pdf-other-experience .cv-section {
               margin-bottom: 2mm !important;
@@ -359,7 +380,9 @@ function renderHtml(locale: PdfCvLocale): string {
                 <div class="cv-col">
                   ${section(labels[locale].skills, renderSkills(locale), true)}
                   ${section(labels[locale].languages, renderLanguages(locale), true)}
-                  ${section(labels[locale].education, renderEducation(locale), true)}
+                  <div class="cv-pdf-education">
+                    ${section(labels[locale].education, renderEducation(locale), true)}
+                  </div>
                 </div>
               </div>
             </div>
