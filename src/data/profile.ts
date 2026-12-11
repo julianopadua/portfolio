@@ -3,8 +3,8 @@ import type { Profile } from './types'
 export const profile: Profile = {
   name: 'Juliano Pádua',
   tagline: {
-    pt: 'Doutorando em Ciência da Computação na UFSCar · Estagiário em Fraud Analytics na InComm Payments',
-    en: 'Ph.D. Student in Computer Science at UFSCar · Fraud Analytics Intern at InComm Payments',
+    pt: 'Doutorando em Ciência da Computação na UFSCar · Fraud Analyst I na InComm Payments',
+    en: 'Ph.D. Student in Computer Science at UFSCar · Fraud Analyst I at InComm Payments',
   },
   bio: [
     {
@@ -16,8 +16,8 @@ export const profile: Profile = {
       en: 'At UFSCar, I was a Teaching Assistant for Introduction to Computing and a tutor for Analytic Geometry. In Mar 2026 I defended my undergraduate thesis on Cerrado fire hotspot prediction with machine learning. In my Ph.D., I research temporal fusion and spatial generalization for dynamic active-fire susceptibility in Brazilian Conservation Units.',
     },
     {
-      pt: 'Profissionalmente, estagiei na Leadfy Imob, na HedgePoint Global Markets e no Laboratório Maricondi; atuei como desenvolvedor voluntário na All Juice Capital. Atualmente sou estagiário em Fraud Business Analytics na InComm Payments, em ambiente internacional.',
-      en: 'Professionally, I interned at Leadfy Imob, HedgePoint Global Markets, and Laboratório Maricondi; volunteered as a developer at All Juice Capital. I am currently a Fraud Business Analytics Intern at InComm Payments in an English-only environment.',
+      pt: 'Profissionalmente, estagiei na Leadfy Imob, na HedgePoint Global Markets e no Laboratório Maricondi; atuei como desenvolvedor voluntário na All Juice Capital. Atualmente sou Fraud Analyst I na InComm Payments, com foco em detecção de anomalias, em ambiente internacional.',
+      en: 'Professionally, I interned at Leadfy Imob, HedgePoint Global Markets, and Laboratório Maricondi; volunteered as a developer at All Juice Capital. I am currently a Fraud Analyst I at InComm Payments, focused on anomaly detection, in an English-only environment.',
     },
   ],
   location: {

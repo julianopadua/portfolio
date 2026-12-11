@@ -79,7 +79,7 @@ export const pdfCvDocument: PdfCvDocument = {
     },
     {
       label: { pt: 'Domínios de negócio', en: 'Business Domains' },
-      items: ['fraud analytics', 'risk analysis', 'market intelligence', 'commodities', 'environmental data'],
+      items: ['fraud analytics', 'anomaly detection', 'risk analysis', 'market intelligence', 'commodities', 'environmental data'],
     },
     {
       label: { pt: 'Ferramentas', en: 'Tools' },
@@ -88,14 +88,34 @@ export const pdfCvDocument: PdfCvDocument = {
   ],
   experience: [
     {
-      id: 'incomm',
+      id: 'incomm-analyst',
+      organization: 'InComm Payments',
+      title: {
+        pt: 'Fraud Analyst I',
+        en: 'Fraud Analyst I',
+      },
+      location: { pt: 'Remoto - Atlanta, GA', en: 'Remote - Atlanta, GA' },
+      period: { pt: 'Out 2026 - Atual', en: 'Oct 2026 - Present' },
+      bullets: [
+        {
+          pt: 'Análise de fraude com foco em detecção de anomalias, em ambiente corporativo 100% em inglês.',
+          en: 'Fraud analysis focused on anomaly detection, in a 100% English-speaking corporate environment.',
+        },
+        {
+          pt: 'Monitoramento e investigação de sinais com Splunk, Accertify, KPIs e colaboração entre times de negócio, tecnologia e operação.',
+          en: 'Monitor and investigate signals with Splunk, Accertify, and KPIs, collaborating across business, technology, and operations teams.',
+        },
+      ],
+    },
+    {
+      id: 'incomm-intern',
       organization: 'InComm Payments',
       title: {
         pt: 'Estagiário em Fraud Business Analytics',
         en: 'Fraud Business Analytics Intern',
       },
       location: { pt: 'Remoto - Atlanta, GA', en: 'Remote - Atlanta, GA' },
-      period: { pt: 'Nov 2025 - Atual', en: 'Nov 2025 - Present' },
+      period: { pt: 'Nov 2025 - Set 2026', en: 'Nov 2025 - Sep 2026' },
       bullets: [
         {
           pt: 'Atuação em ambiente corporativo 100% em inglês, com colaboração recorrente entre times de negócio, tecnologia e operação.',

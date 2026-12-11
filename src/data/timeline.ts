@@ -186,6 +186,7 @@ export const timelineEvents: TimelineEvent[] = [
       pt: 'Fraud analytics e prevenção a fraudes em ambiente 100% em inglês.',
       en: 'Fraud analytics and prevention in an English-only environment.',
     },
+    href: 'https://www.incomm.com/',
     tags: ['fraud', 'analytics', 'data'],
   },
   {
@@ -342,5 +343,24 @@ export const timelineEvents: TimelineEvent[] = [
     },
     href: 'https://www.ppgcc.ufscar.br/',
     tags: ['phd', 'machine-learning', 'remote-sensing', 'wildfire'],
+  },
+  {
+    id: 'incomm-fraud-analyst',
+    kind: 'experience',
+    start: '2026-10',
+    sortOrder: 19,
+    logo: 'icons/incomm-logo.png',
+    displayPeriod: { pt: 'Out 2026', en: 'Oct 2026' },
+    title: {
+      pt: 'Comecei como Fraud Analyst I na InComm Payments',
+      en: 'I started as Fraud Analyst I at InComm Payments',
+    },
+    organization: { pt: 'InComm Payments', en: 'InComm Payments' },
+    summary: {
+      pt: 'Atuação em análise de fraude com foco em detecção de anomalias, em ambiente 100% em inglês.',
+      en: 'Fraud analytics focused on anomaly detection, in an English-only environment.',
+    },
+    href: 'https://www.incomm.com/',
+    tags: ['fraud', 'anomaly-detection', 'analytics'],
   },
 ]

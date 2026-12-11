@@ -6,8 +6,8 @@ export const cvDocument: CvDocumentData = {
   profile: {
     name: profile.name,
     headline: {
-      pt: 'Machine Learning Researcher | Fraud Business Analyst | Data & Environmental Intelligence',
-      en: 'Machine Learning Researcher | Fraud Business Analyst | Data & Environmental Intelligence',
+      pt: 'Machine Learning Researcher | Fraud Analyst I | Data & Environmental Intelligence',
+      en: 'Machine Learning Researcher | Fraud Analyst I | Data & Environmental Intelligence',
     },
     summary: {
       pt: 'Doutorando em Ciência da Computação no PPGCC/UFSCar e engenheiro de computação formado pela UFSCar, com experiência em ciência de dados, análise de mercado e desenvolvimento de soluções orientadas a resultados. Pesquiso fusão temporal e generalização espacial para suscetibilidade dinâmica a focos ativos em Unidades de Conservação brasileiras.',
@@ -31,9 +31,31 @@ export const cvDocument: CvDocumentData = {
       roles: [
         {
           title: {
+            pt: 'Fraud Analyst I',
+            en: 'Fraud Analyst I',
+          },
+          period: { pt: 'Out 2026 - Atual', en: 'Oct 2026 - Present' },
+          bullets: [
+            {
+              pt: 'Análise de fraude com foco em detecção de anomalias, em ambiente 100% em inglês.',
+              en: 'Fraud analysis focused on anomaly detection, in an English-only environment.',
+            },
+            {
+              pt: 'Análises com Splunk, Accertify e dashboards para visibilidade de KPIs e qualidade de sinais de fraude.',
+              en: 'Analytics with Splunk, Accertify, and dashboards for KPI visibility and fraud signal quality.',
+            },
+            {
+              pt: 'Colaboração com equipes de negócio e tecnologia em fluxos de investigação e documentação de casos.',
+              en: 'Collaboration with business and technology teams on investigation workflows and case documentation.',
+            },
+          ],
+        },
+        {
+          title: {
             pt: 'Estagiário em Fraud Business Analytics',
             en: 'Fraud Business Analytics Intern',
           },
+          period: { pt: 'Nov 2025 - Set 2026', en: 'Nov 2025 - Sep 2026' },
           bullets: [
             {
               pt: 'Monitoramento de padrões de fraude e apoio à prevenção por meio de análise de dados em ambiente 100% em inglês.',
@@ -127,6 +149,7 @@ export const cvDocument: CvDocumentData = {
     { label: { pt: 'Análise e desenvolvimento de sistemas', en: 'Systems analysis & development' } },
     { label: { pt: 'Desenvolvimento full stack', en: 'Full stack development' } },
     { label: { pt: 'Análise de fraude', en: 'Fraud analytics' } },
+    { label: { pt: 'Detecção de anomalias', en: 'Anomaly detection' } },
     { label: { pt: 'Machine Learning', en: 'Machine Learning' } },
     { label: { pt: 'Python', en: 'Python' } },
     { label: { pt: 'SQL', en: 'SQL' } },
